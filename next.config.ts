@@ -2,7 +2,9 @@ import { withSentryConfig } from "@sentry/nextjs/config";
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  experimental: {
+    agentUpgrade: "security",
+  },
 };
 
 export default withSentryConfig(nextConfig, {
